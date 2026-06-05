@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outlined speed meter dial -->
+    <path
+        android:strokeColor="#10B981"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M 31.4,76.6 A 32,32 0 1,1 76.6,76.6" />
+
+    <!-- Indicator Tick Marks -->
+    <path
+        android:strokeColor="#EAB308"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M 76.6,76.6 L 71.0,71.0" />
+    <path
+        android:strokeColor="#EF4444"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M 74,48 L 67,48" />
+
+    <!-- Gauge Needle (Sharp pointer vector) -->
+    <path
+        android:fillColor="#F43F5E"
+        android:pathData="M 54,54 L 50,54 L 68,30 L 54,50 Z" />
+
+    <!-- Center Hub Pin -->
+    <path
+        android:fillColor="#F43F5E"
+        android:pathData="M 54,54 m -6,0 a 6,6 0 1,0 12,0 a 6,6 0 1,0 -12,0" />
+    <!-- Center Hub Inner Highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 54,54 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0" />
+</vector>

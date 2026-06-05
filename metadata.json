@@ -1,0 +1,6 @@
+{
+  "name": "Speedometer",
+  "description": "A responsive GPS speedometer app that calculates velocity and alerts the user by dynamically changing the background color (green, yellow, red) based on safety thresholds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
